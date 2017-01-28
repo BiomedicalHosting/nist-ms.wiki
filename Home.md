@@ -1,2 +1,2 @@
-# Welcome to the nist-ms webcomponent!
+# Welcome to the nist-ms web component!
 
